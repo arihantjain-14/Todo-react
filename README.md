@@ -86,9 +86,6 @@ npm run dev
 
 ![preview](image.png)
 
-```
-/screenshots
-```
 
 ---
 
